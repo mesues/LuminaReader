@@ -1,0 +1,131 @@
+.inlineReader {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.readerCard {
+  background-color: white;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-color);
+}
+
+.readerContainer {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.countdown {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.wordDisplay {
+  font-size: 2.5rem;
+  font-family: var(--font-serif);
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+}
+
+.headerWord {
+  font-weight: 800;
+  transform: scale(1.1);
+  color: var(--text-main);
+}
+
+.orpFocus {
+  color: #d32f2f;
+}
+
+.orpStart { text-align: right; flex: 1; }
+.orpEnd { text-align: left; flex: 1; }
+
+.focusLineTop, .focusLineBottom {
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 12px;
+  background-color: var(--accent-color);
+  transform: translateX(-50%);
+}
+
+.focusLineTop { top: -20px; }
+.focusLineBottom { bottom: -20px; }
+
+.progressContainer {
+  height: 4px;
+  background-color: var(--bg-paper);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: var(--accent-color);
+  transition: width 0.1s linear;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mainControls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconBtn {
+  background: none;
+  color: var(--text-secondary);
+}
+
+.playBtn {
+  background-color: var(--accent-color);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wpmControl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.wpmControl input {
+  width: 60px;
+  text-align: center;
+  padding: 4px;
+}
+
+.settingsPanel {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color);
+}
+
+.settingsPanel input {
+  width: 100%;
+}

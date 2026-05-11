@@ -1,0 +1,210 @@
+.readerLayout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  height: calc(100vh - 65px);
+  background-color: var(--bg-paper);
+}
+
+.sidebar {
+  background-color: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.sidebarHeader {
+  margin-bottom: 25px;
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-sidebar);
+  z-index: 10;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.backBtn {
+  background: none;
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.bookTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-main);
+}
+
+.bookTitle h3 {
+  font-size: 1.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pageList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pageItem {
+  text-align: left;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: var(--transition-smooth);
+}
+
+.pagePreview {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.pageNum {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  background: white;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.previewText {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.activePage {
+  background: white;
+  border-color: var(--accent-color);
+  box-shadow: var(--shadow-soft);
+}
+
+.activePage .pageNum {
+  background: var(--accent-color);
+  color: white;
+}
+
+.activePage .previewText {
+  color: var(--text-main);
+}
+
+.contentArea {
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  position: relative;
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0;
+  background-color: rgba(244, 236, 216, 0.95);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+  padding: 15px 40px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.headerControls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pageIndicator {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.speedReadBtn {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 8px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.speedReadBtn.active {
+  background-color: #d32f2f;
+}
+
+.contentWrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 40px 60px 40px;
+}
+
+.textContent {
+  background: white;
+  padding: 60px;
+  box-shadow: var(--shadow-soft);
+  min-height: 800px;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.8;
+  border-radius: 4px;
+}
+
+.headerText {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin: 40px 0 20px 0;
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+.bodyText {
+  margin-bottom: 20px;
+  color: var(--text-main);
+  text-align: justify;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.navigation button {
+  background: white;
+  border: 1px solid var(--border-color);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.navigation button:not(:disabled):hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+.navigation button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,95 @@
+.authContainer {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--bg-paper) 0%, #ede3cc 100%);
+}
+
+.authCard {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.logoArea {
+  margin-bottom: 30px;
+}
+
+.icon {
+  color: var(--accent-color);
+  margin-bottom: 12px;
+}
+
+.logoArea h1 {
+  font-size: 2rem;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.logoArea p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.submitBtn {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  margin: -10px 0;
+}
+
+.toggle {
+  margin-top: 24px;
+}
+
+.toggle button {
+  background: none;
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.toggle button:hover {
+  text-decoration: underline;
+}
